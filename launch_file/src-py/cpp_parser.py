@@ -669,6 +669,7 @@ BASE_TYPES: dict[str, Type] = {
     'int16_t': Integer(4, signed=True),
     'int32_t': Integer(4, signed=True),
     'int64_t': Integer(8, signed=True),
+    'double': Float(8),
     # 'systime_t': Integer(4)
 }
 BASE_TEMPLATES: dict[str, Template] = {}
